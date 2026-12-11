@@ -99,20 +99,4 @@ Depois de ver como esse tipo de ataque funciona, ficam claras algumas medidas qu
 
 ## Considerações finais
 
-Esse projeto me ajudou a entender na prática como um ataque de força bruta funciona, desde a preparação do ambiente até a execução e análise do resultado. Dava pra ter ido além e testado os outros cenários (DVWA e SMB), mas preferi focar em fazer um cenário completo e bem explicado.
-
----
-
-**Estrutura do repositório:**
-
-```
-projeto-bruteforce-medusa/
-├── README.md
-├── wordlists/
-│   ├── usuarios.txt
-│   └── senhas.txt
-└── images/
-    └── (prints do processo)
-```
-
-&nbsp;
+Esse projeto me ajudou a entender na prática como um ataque de força bruta funciona, desde a preparação do ambiente até a execução e análise do resultado. Dava pra ter ido além e testado os outros cenários (DVWA e SMB), mas preferi focar em fazer um cenário completo mais básico e explicado.
